@@ -130,14 +130,11 @@ python -m unittest -v test_evaluate framework.test_redence
 If you use ReDence in your research, please cite the paper.
 
 ```bibtex
-@misc{kaur2026redencehybridagenticmodel,
-  title         = {{ReDence}: A Hybrid Agentic and System One Model Framework for Rapid, Evidence-Grounded Detection of Social Engineering Scams},
-  author        = {Kaur, Jaishnoor and Horáček, Josef and Waskom, Ian and Saha Roy, Sayak},
-  year          = {2026},
-  eprint        = {2610.30963},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CR},
-  url           = {https://arxiv.org/abs/2610.30963}
+@article{kaur2026redence,
+  title={ReDence: A Hybrid Agentic and Decision-Model Framework for Rapid, Evidence-Grounded Detection of Modern Social Engineering Scams},
+  author={Kaur, Jaishnoor and Hor{\'a}{\v{c}}ek, Josef and Waskom, Ian and Roy, Sayak Saha},
+  journal={arXiv preprint arXiv:2610.30963},
+  year={2026}
 }
 ```
 
