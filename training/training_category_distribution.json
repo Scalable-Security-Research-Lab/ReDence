@@ -1,0 +1,80 @@
+{
+  "unit": "distinct target hostname, lowercased with leading www. and trailing dot removed",
+  "paper_unit": "unique websites in the development dataset",
+  "annotation": "Provisional report-derived categories. Null indicates no supervised category. Train, validation and test memberships follow the existing Decider manifest.",
+  "category_order": [
+    "Online Purchase",
+    "Counterfeit Products",
+    "Advance-Fee Loans",
+    "Investment",
+    "Debt Collection",
+    "Employment",
+    "Sweepstakes/Lottery/Prizes"
+  ],
+  "paper_targets": {
+    "Online Purchase": 479,
+    "Counterfeit Products": 109,
+    "Advance-Fee Loans": 30,
+    "Investment": 26,
+    "Debt Collection": 37,
+    "Employment": 32,
+    "Sweepstakes/Lottery/Prizes": 15
+  },
+  "observed_distinct_hosts_all": {
+    "Online Purchase": 420,
+    "Counterfeit Products": 13,
+    "Advance-Fee Loans": 15,
+    "Investment": 38,
+    "Debt Collection": 18,
+    "Employment": 31,
+    "Sweepstakes/Lottery/Prizes": 7
+  },
+  "observed_distinct_hosts_by_split": {
+    "test": {
+      "Online Purchase": 37,
+      "Counterfeit Products": 0,
+      "Advance-Fee Loans": 1,
+      "Investment": 5,
+      "Debt Collection": 2,
+      "Employment": 6,
+      "Sweepstakes/Lottery/Prizes": 1
+    },
+    "train": {
+      "Online Purchase": 336,
+      "Counterfeit Products": 13,
+      "Advance-Fee Loans": 12,
+      "Investment": 28,
+      "Debt Collection": 14,
+      "Employment": 17,
+      "Sweepstakes/Lottery/Prizes": 5
+    },
+    "validation": {
+      "Online Purchase": 47,
+      "Counterfeit Products": 0,
+      "Advance-Fee Loans": 2,
+      "Investment": 5,
+      "Debt Collection": 2,
+      "Employment": 8,
+      "Sweepstakes/Lottery/Prizes": 1
+    }
+  },
+  "decider_category_examples_train": {
+    "Online Purchase": 292,
+    "Counterfeit Products": 8,
+    "Advance-Fee Loans": 7,
+    "Investment": 27,
+    "Debt Collection": 13,
+    "Employment": 13,
+    "Sweepstakes/Lottery/Prizes": 5
+  },
+  "investigator_category_weight_totals_train": {
+    "Online Purchase": 479,
+    "Counterfeit Products": 109,
+    "Advance-Fee Loans": 30,
+    "Investment": 26,
+    "Debt Collection": 37,
+    "Employment": 32,
+    "Sweepstakes/Lottery/Prizes": 15
+  },
+  "weight_unit": "Category-loss units, distinct from the observed site counts. Use only on the Investigator category field. Decider recommended_sampling_weight gives the same relative proportions within the category task."
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+/models/*
+!/models/how_to_download.txt
+!/models/investigator/
+!/models/decider/
+/models/*/checkpoints/
+*.swp
+results.jsonl
+*.artifacts/
