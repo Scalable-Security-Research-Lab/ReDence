@@ -141,5 +141,3 @@ If you use ReDence in your research, please cite the paper.
 ## License
 
 **License (Apache-2.0).** The ReDence source code is released under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0). The full text is in [**LICENSE**](LICENSE).
-
-Separate redistribution terms for the bundled training data have not been specified. The base checkpoints are available from their respective publishers.
